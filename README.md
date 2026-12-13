@@ -47,13 +47,20 @@ The project focuses on implementing matrix operations using core Python concepts
 
 MatrixForge is currently under development and is not yet published on PyPI.
 
-To use MatrixForge locally:
+### Clone the Repository
 
-1. Download or clone the project repository.
-2. Place `matrix.py` in your Python project directory.
-3. Import the `Matrix` class into your Python script.
+```bash
+git clone https://github.com/ayushk9872/MatrixForge.git
+cd MatrixForge
+```
 
-No external numerical libraries such as NumPy are required.
+### Import the Matrix Class
+
+```python
+from matrix import Matrix
+```
+
+MatrixForge is implemented using core Python and does not require external numerical libraries such as NumPy.
 
 ## Usage
 
@@ -152,7 +159,7 @@ The `Matrix` class provides the following methods and operations.
 | `determinant()` | Calculates the determinant of a square matrix. |
 | `inverse()` | Calculates the inverse of a square matrix. |
 | `diagonal()` | Returns the diagonal elements of a matrix. |
-| `reshape(rows, columns)` | Reshapes a matrix into specified dimensions. |
+| `reshape(new_rows, new_columns)` | Reshapes a matrix into specified dimensions. |
 | `flatten()` | Converts matrix elements into a one-dimensional list. |
 
 ### 4. Statistical Operations
@@ -186,23 +193,23 @@ The `Matrix` class provides the following methods and operations.
 | `str(A)` | Returns a readable string representation of the matrix. |
 | `repr(A)` | Returns an unambiguous representation of the matrix. |
 
+
 ## Testing
 
-MatrixForge uses `pytest` for automated testing.
+MatrixForge uses **pytest** for automated testing.
 
 The test suite covers:
 
-- Matrix creation and input validation.
-- Matrix arithmetic operations.
-- Indexing and element modification.
-- Mathematical operations.
-- Statistical operations.
-- Edge cases and error handling.
-- Numerical accuracy of determinant and inverse calculations.
+- Matrix creation and input validation
+- Matrix arithmetic operations
+- Indexing and element modification
+- Mathematical and statistical operations
+- Edge cases and error handling
+- Numerical accuracy of determinant and inverse calculations
 
 ### Run Tests
 
-Clone or download the repository and execute:
+From the project root directory, execute:
 
 ```bash
 py -m pytest -v
@@ -210,19 +217,21 @@ py -m pytest -v
 
 ### Test Results
 
-All **64 test cases** are passing successfully.
+All **64 test cases pass successfully**.
 
 ```text
-64 passed
+Current test status: 64 passed
 ```
+
 ## Project Structure
 
 ```text
 MatrixForge/
 │
-├── matrix.py
-├── README.md
+├── tests/
+│   └── test_matrix.py
 │
-└── tests/
-    └── test_matrix.py
+├── .gitignore
+├── README.md
+└── matrix.py
 ```
