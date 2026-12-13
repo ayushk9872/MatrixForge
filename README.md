@@ -9,6 +9,13 @@ It provides fundamental matrix operations and mathematical functionalities, incl
 The project focuses on implementing matrix operations using core Python concepts without relying on external numerical libraries like NumPy.
 
 ## Features
+## Technical Highlights
+
+- Object-Oriented Design using Python classes and methods.
+- Operator overloading for matrix arithmetic.
+- Input validation and defensive copying.
+- Custom matrix operations implemented without NumPy.
+- Automated testing using pytest.
 
 ### Matrix Creation
 - Create matrices using nested lists.
@@ -137,7 +144,7 @@ The `Matrix` class provides the following methods and operations.
 |---|---|
 | `Matrix(data)` | Creates a matrix from nested lists or tuples. |
 | `Matrix.zeros(rows, columns)` | Creates a zero matrix. |
-| `Matrix.identity(rows, columns)` | Creates an identity matrix. |
+|`Matrix.identity(rows, columns)` | Creates a square identity matrix. Both dimensions must be equal. |
 
 ### 2. Arithmetic Operations
 
@@ -161,6 +168,15 @@ The `Matrix` class provides the following methods and operations.
 | `diagonal()` | Returns the diagonal elements of a matrix. |
 | `reshape(new_rows, new_columns)` | Reshapes a matrix into specified dimensions. |
 | `flatten()` | Converts matrix elements into a one-dimensional list. |
+
+### Implementation Details
+
+| Operation | Algorithm |
+|---|---|
+| Determinant | Recursive Laplace expansion |
+| Matrix Inverse | Gauss-Jordan elimination with partial pivoting |
+| Matrix Multiplication | Row-by-column multiplication |
+| Matrix Transpose | Nested list transformation |
 
 ### 4. Statistical Operations
 
